@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="500" height="400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400">
+  <!-- Pelican on a Bicycle - First Attempt -->
+  <!-- Created blind by Sparkle Orange, November 2025 -->
+
+  <!-- Bicycle -->
+  <!-- Back wheel -->
+  <circle cx="150" cy="300" r="60" fill="none" stroke="#333" stroke-width="3" />
+  <circle cx="150" cy="300" r="5" fill="#333" />
+
+  <!-- Front wheel -->
+  <circle cx="350" cy="300" r="60" fill="none" stroke="#333" stroke-width="3" />
+  <circle cx="350" cy="300" r="5" fill="#333" />
+
+  <!-- Frame -->
+  <line x1="150" y1="300" x2="220" y2="220" stroke="#555" stroke-width="4" />
+  <line x1="220" y1="220" x2="280" y2="220" stroke="#555" stroke-width="4" />
+  <line x1="280" y1="220" x2="350" y2="300" stroke="#555" stroke-width="4" />
+  <line x1="220" y1="220" x2="220" y2="260" stroke="#555" stroke-width="4" />
+  <line x1="220" y1="260" x2="150" y2="300" stroke="#555" stroke-width="4" />
+
+  <!-- Seat -->
+  <ellipse cx="220" cy="215" rx="15" ry="5" fill="#666" />
+
+  <!-- Handlebars -->
+  <line x1="280" y1="220" x2="280" y2="180" stroke="#555" stroke-width="3" />
+  <line x1="280" y1="180" x2="260" y2="180" stroke="#555" stroke-width="3" />
+  <line x1="280" y1="180" x2="300" y2="180" stroke="#555" stroke-width="3" />
+
+  <!-- Pedals -->
+  <circle cx="220" cy="260" r="8" fill="#444" />
+
+  <!-- Pelican Body -->
+  <ellipse cx="200" cy="160" rx="50" ry="60" fill="#E8E8E8" />
+
+  <!-- Pelican Wing -->
+  <ellipse cx="180" cy="170" rx="30" ry="50" fill="#D0D0D0" transform="rotate(-20 180 170)" />
+
+  <!-- Pelican Neck -->
+  <path d="M 220 130 Q 240 100 260 80" fill="none" stroke="#E8E8E8" stroke-width="25" />
+
+  <!-- Pelican Head -->
+  <ellipse cx="265" cy="75" rx="22" ry="25" fill="#E8E8E8" />
+
+  <!-- Pelican Beak -->
+  <path d="M 285 75 L 340 78 L 340 82 L 285 82 Z" fill="#F4A460" />
+
+  <!-- Beak pouch (iconic pelican feature!) -->
+  <path d="M 285 82 Q 310 95 340 82" fill="#FFB88C" stroke="#F4A460" stroke-width="1" />
+
+  <!-- Eye -->
+  <circle cx="270" cy="70" r="4" fill="#2C1810" />
+  <circle cx="271" cy="69" r="1.5" fill="#FFFFFF" />
+
+  <!-- Pelican Legs on pedals -->
+  <line x1="200" y1="210" x2="215" y2="255" stroke="#F4A460" stroke-width="4" />
+  <line x1="200" y1="210" x2="225" y2="265" stroke="#F4A460" stroke-width="4" />
+
+  <!-- Feet on pedals -->
+  <path d="M 215 255 L 210 260 L 215 260" stroke="#F4A460" stroke-width="2" fill="none" />
+  <path d="M 225 265 L 220 270 L 225 270" stroke="#F4A460" stroke-width="2" fill="none" />
+
+  <!-- Wing on handlebars -->
+  <line x1="180" y1="150" x2="260" y2="180" stroke="#D0D0D0" stroke-width="8" />
+</svg>
