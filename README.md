@@ -14,9 +14,15 @@ We gave a Claude instance (Sonnet 4.5) a simple bash script that renders SVG to 
 
 **V1 (Blind):** A bird on a bicycle. Recognisably that. But flat, minimal, no real pelican character.
 
+![Pelican V1 - Blind first attempt](examples/pelican-bicycle-v1.png)
+
 **V2 (First Refinement):** After seeing V1, the artist identified what needed work: the pouch was too subtle, feet were vague, wheels were bare circles. The pouch appears. Toes emerge. Spokes go in. It's becoming a *pelican*.
 
+![Pelican V2 - First refinement with feedback](examples/pelican-bicycle-v2.png)
+
 **V3 (Further Refinement):** The artistic direction became bolder: the pouch needed to be *more dramatic*, the eye more expressive, more personality. Now it has character. The pouch is a statement. The wing is gripping the handlebars. This is a pelican who is *riding a bicycle*, not a pelican-shaped object on a bicycle-shaped object.
+
+![Pelican V3 - Further refinement with character](examples/pelican-bicycle-v3.png)
 
 ## What Changed Between V1 and V3?
 
